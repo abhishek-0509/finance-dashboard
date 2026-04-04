@@ -10,7 +10,7 @@ A modern **Fintech Dashboard** built using **React + Tailwind CSS**, designed to
 
 ## 📂 GitHub Repository
 
-👉 https://github.com/yourusername/fintech-dashboard
+👉 https://github.com/abhishek-0509/fintech-dashboard.git
 
 ---
 
